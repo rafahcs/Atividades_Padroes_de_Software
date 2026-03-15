@@ -1,8 +1,9 @@
 package Estrategias;
 
-public class Defensividade extends Strategies{
-	public Strategies execute(String data) {
-		System.out.println("Escolhida estrategia Defensividade\n");
-		return new Defensividade();
+public class Defensividade extends Strategies {
+	@Override
+	public void execute() {
+		System.out.println("Escolhida estrategia defensiva\n");
 	}
+	
 }

@@ -1,5 +1,5 @@
 package Game;
 
 public abstract class CreatorUnit {
-	public abstract CreatorUnit createUnit();
+	public abstract IUnit createUnit();
 }
