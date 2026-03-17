@@ -6,7 +6,7 @@ public class Battle {
     public Battle(Strategies strategy) {
         this.strategy = strategy;
     }
-
+    
     public void setStrategy(Strategies strategy) {
         this.strategy = strategy;
     }

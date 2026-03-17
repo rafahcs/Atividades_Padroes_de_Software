@@ -1,0 +1,13 @@
+Milena Caroline 
+Rafael Henrique 
+
+Instruções do Jogo:
+
+1. O jogador começa escolhendo uma unidade para batalha. Ele pode escolher entre as unidades A e B ou escolher sair do sistema.
+2. Escolher uma estratégia de batalha. As estratégias disponíveis são 'Agressividade' e 'Defensividade'.
+3. O sistema gera uma nova batalha. Retorna ao usuário a unidade militar e a estratégia escolhida.
+4. O usuário pressiona enter para reiniciar o sistema. Ele pode escolhar uma nova unidade ou sair da aplicação.
+
+Uso dos padrões:
+-Strategy -> utilizado para gerenciar as estratégias de batalha Agressividade e Defensividade.
+-Factory Method -> utilizado para fabricar unidades militares do tipo UnitA ou UnitB

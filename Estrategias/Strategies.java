@@ -1,14 +1,11 @@
 package Estrategias;
 
 public abstract class Strategies {
-    /**
-     * Executa a estratégia.
-     */
+
+    //Executa a estratégia.
     public abstract void execute();
 
-    /**
-     * Nome legível da estratégia para exibição.
-     */
+    // Exibe nome da estratégia escolhida
     public String getName() {
         return getClass().getSimpleName();
     }
