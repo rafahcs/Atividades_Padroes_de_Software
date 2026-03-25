@@ -16,15 +16,15 @@ public class CursoPremium extends Curso{
 	protected void avaliacoes() {
 		for(int i = 1; i < 5; i++)
 			System.out.println("Avaliacao " + i);
+	}
 	
 	@Override
-	protected void atividadesAvancadas() {
+	protected void atividadesAvancadas(Curso c) {
     	System.out.println("Curso Premium / Curso Intensivo");
     }
 	
 	@Override
-	protected void avaliacoesAvancadas() {
+	protected void avaliacoesAvancadas(Curso c) {
     	System.out.println("Curso Premium / Curso Intensivo");
     }
 }
-

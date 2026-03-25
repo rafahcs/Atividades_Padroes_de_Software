@@ -6,10 +6,10 @@ public abstract class Curso {
 	
 	public void iniciarCurso(Curso c) {
 		atividades();
-		atividadesAvancadas(); //se for premium ou intensivo
+		atividadesAvancadas(c); //se for premium ou intensivo
 		prazoCurso();
 		avaliacoes();
-		avaliacoesAvancadas(); //se for apenas premium
+		avaliacoesAvancadas(c); //se for apenas premium
 		valorCurso();
 	};
 	
@@ -32,5 +32,7 @@ public abstract class Curso {
     	//somar os valores dos recursos 
     	//para premium e intensivo
     }
+
+	
 
 }
