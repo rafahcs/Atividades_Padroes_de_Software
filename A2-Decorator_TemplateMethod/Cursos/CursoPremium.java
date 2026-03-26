@@ -1,6 +1,13 @@
 package Cursos;
 
 public class CursoPremium extends Curso{
+	protected static double valorCurso = 99.90;
+
+	/*public CursoPremium(Curso c){
+		super(c);
+		valorCurso = 99.90;
+	}*/
+
 	@Override
     protected void atividades(){
 		for(int i = 1; i < 4; i++)
@@ -9,7 +16,7 @@ public class CursoPremium extends Curso{
 	
 	@Override
     protected void prazoCurso() {
-    	System.out.println("15 dias de curso");
+    	System.out.println("6 meses de curso");
     }
 	
 	@Override
@@ -18,13 +25,15 @@ public class CursoPremium extends Curso{
 			System.out.println("Avaliacao " + i);
 	}
 	
-	@Override
-	protected void atividadesAvancadas(Curso c) {
-    	System.out.println("Curso Premium / Curso Intensivo");
-    }
+	protected void atividadesAvancadas() {
+		super.atividadesAvancadas();
+	}
 	
-	@Override
-	protected void avaliacoesAvancadas(Curso c) {
-    	System.out.println("Curso Premium / Curso Intensivo");
+	protected void avaliacoesAvancadas() {
+    	super.atividadesAvancadas();
     }
+
+	public String toString(){
+		return "Curso Premium";
+	}
 }

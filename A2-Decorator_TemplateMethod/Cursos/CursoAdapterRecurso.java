@@ -1,15 +1,13 @@
 package Cursos;
-import Recursos.IRecurso;
+import Recursos.RecursoDecorator;
 
-public class CursoAdapterRecurso implements IRecurso{
-	private Curso nomeCurso;
+public class CursoAdapterRecurso extends RecursoDecorator {
 	
-	public CursoAdapterRecurso(Curso c) {
-		this.nomeCurso = c;
-	}
+	/*public CursoAdapterRecurso(RecursoDecorator r){
+		super(r);
+	}*/
 	
-	@Override
-	public void estudar() {
-		nomeCurso.iniciarCurso(nomeCurso);
+	public double valorRecursos(){
+		return super.somaRecursos();
 	}
 }

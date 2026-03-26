@@ -1,12 +1,11 @@
 package Recursos;
 
-public class AulasAovivo extends BaseDecorator{
-	
-	public AulasAovivo(IRecurso rec) {
+public class AulasAovivo extends RecursoDecorator{
+	protected static double valor = 30;
+
+	/*public AulasAovivo(RecursoDecorator rec) {
 		super(rec);
-	}
+		valor = 30;
+	}*/
 	
-	public void estudar(){
-        System.out.println("Aulas ao vivo disponíveis");
-    }
 }

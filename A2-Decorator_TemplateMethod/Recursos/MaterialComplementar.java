@@ -1,13 +1,11 @@
 package Recursos;
 
-public class MaterialComplementar extends BaseDecorator{
-	 
-	public MaterialComplementar(IRecurso rec) {
-		super(rec);
-	}
-	
-	public void estudar(){
-	   System.out.println("Material complementar disponível");
-	}
+public class MaterialComplementar extends RecursoDecorator{
+	protected static double valor = 20;
 
+	/*public MaterialComplementar(RecursoDecorator rec) {
+		super(rec);
+		valor = 20;
+	}*/
+	
 }

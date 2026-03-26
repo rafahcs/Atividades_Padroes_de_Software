@@ -1,12 +1,11 @@
 package Recursos;
 
-public class ForumExclusivo extends BaseDecorator{
-	
-	public ForumExclusivo(IRecurso rec) {
-		super(rec);
-	}
+public class ForumExclusivo extends RecursoDecorator{
+	protected static double valor = 20;
 
-	public void estudar(){
-        System.out.println("Fórum aberto para interação");
-    }
+	/*public ForumExclusivo(RecursoDecorator rec) {
+		super(rec);
+		valor = 20;
+	}*/
+
 }

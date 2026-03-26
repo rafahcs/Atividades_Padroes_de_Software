@@ -1,13 +1,11 @@
 package Recursos;
 
-public class MaterialIndividual extends BaseDecorator{
-	
-	public MaterialIndividual(IRecurso rec) {
+public class MaterialIndividual extends RecursoDecorator{
+	protected static double valor = 50;
+
+	/*public MaterialIndividual(RecursoDecorator rec) {
 		super(rec);
-	}
-	
-	public void estudar(){
-        System.out.println("Material Individual disponível");
-    }
+		valor = 50;
+	}*/
 
 }
