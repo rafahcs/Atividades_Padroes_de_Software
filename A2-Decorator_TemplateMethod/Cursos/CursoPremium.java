@@ -2,12 +2,7 @@ package Cursos;
 
 public class CursoPremium extends Curso{
 	protected static double valorCurso = 99.90;
-
-	/*public CursoPremium(Curso c){
-		super(c);
-		valorCurso = 99.90;
-	}*/
-
+	
 	@Override
     protected void atividades(){
 		for(int i = 1; i < 4; i++)

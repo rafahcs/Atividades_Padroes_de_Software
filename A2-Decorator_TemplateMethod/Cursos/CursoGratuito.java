@@ -3,11 +3,6 @@ package Cursos;
 public class CursoGratuito extends Curso{
 	protected static double valorCurso = 0;
 
-	/*public CursoGratuito(Curso c){
-		super(c);
-		valorCurso = 0;
-	}*/
-
 	@Override
     protected void atividades(){
 		for(int i = 1; i < 4; i++)

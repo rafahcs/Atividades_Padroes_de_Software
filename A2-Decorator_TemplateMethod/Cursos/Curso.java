@@ -1,11 +1,6 @@
 package Cursos;
 
-//import Recursos.*;
 public abstract class Curso extends CursoAdapterRecurso{
-
-	/*public Curso(Curso c){
-		super(c);
-	}*/
 
 	public void iniciarCurso(Curso c) {
 		System.out.println(c.toString());
