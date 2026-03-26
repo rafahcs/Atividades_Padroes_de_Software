@@ -1,6 +1,6 @@
 package Recursos;
 
-public class RecursoDecorator implements Recurso{
+public class RecursoDecorator implements IRecurso{
 	/*protected RecursoDecorator m1;
 	
     protected RecursoDecorator(RecursoDecorator recurso){

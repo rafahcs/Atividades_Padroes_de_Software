@@ -1,5 +1,5 @@
 package Recursos;
 
-public interface Recurso {
+public interface IRecurso {
 	public double somaRecursos();
 } 
