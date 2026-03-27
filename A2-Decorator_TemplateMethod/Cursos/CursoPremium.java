@@ -11,7 +11,7 @@ public class CursoPremium extends Curso{
 	
 	@Override
     protected void prazoCurso() {
-    	System.out.println("6 meses de curso");
+    	System.out.print("6 meses de curso\n");
     }
 	
 	@Override
@@ -20,13 +20,13 @@ public class CursoPremium extends Curso{
 			System.out.println("Avaliacao " + i);
 	}
 	
-	protected void atividadesAvancadas() {
-		super.atividadesAvancadas();
+	protected void atividadesAvancadas(int quantidade) {
+		super.atividadesAvancadas(5);
 	}
 	
-	protected void avaliacoesAvancadas() {
-    	super.atividadesAvancadas();
-    }
+	protected void avaliacoesAvancadas(int quantidade) {
+		super.avaliacoesAvancadas(5);
+	}
 
 	public String toString(){
 		return "Curso Premium";

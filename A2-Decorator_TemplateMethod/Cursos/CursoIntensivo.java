@@ -11,7 +11,7 @@ public class CursoIntensivo extends Curso{
 	
 	@Override
     protected void prazoCurso() {
-    	System.out.println("3 meses de curso");
+    	System.out.print("3 meses de curso\n");
     }
 	
 	@Override
@@ -20,8 +20,12 @@ public class CursoIntensivo extends Curso{
 			System.out.println("Avaliacao " + i);
 	}
 	
-	protected void atividadesAvancadas() {
-		super.atividadesAvancadas();
+	protected void atividadesAvancadas(int quantidade) {
+		super.atividadesAvancadas(4);
+	}
+	
+	protected void avaliacoesAvancadas(int quantidade) {
+		super.avaliacoesAvancadas(0);
 	}
 
 	public String toString(){

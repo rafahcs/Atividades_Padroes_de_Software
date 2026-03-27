@@ -1,43 +1,35 @@
 package Cursos;
 
-public abstract class Curso extends CursoAdapterRecurso{
+public abstract class Curso extends CursoAdapterRecurso {
 
 	public void iniciarCurso(Curso c) {
 		System.out.println(c.toString());
-		if(c instanceof CursoGratuito){
-			atividades();
-			prazoCurso();
-			avaliacoes();
-			valorTotal(c);
-		} else if( c instanceof CursoIntensivo){
-			atividades();
-			prazoCurso();
-			avaliacoes();
-			atividadesAvancadas(); 
-			valorTotal(c);
-		} else{
-			atividades();
-			prazoCurso();
-			avaliacoes();
-			atividadesAvancadas(); 
-			avaliacoesAvancadas(); 
-			valorTotal(c);
-		}
-		System.out.println("---------");
-	};
+		
+		System.out.print("Duracao: ");
+		prazoCurso();
+		atividades();
+		avaliacoes();
+		atividadesAvancadas(0); 
+		avaliacoesAvancadas(0); 
+		valorTotal(c);
+		
+		System.out.println("Fim do curso.\n\n\n");
+	}
 	
-    protected abstract void atividades();
+	
+	protected abstract void atividades();
 	protected abstract void prazoCurso();
     protected abstract void avaliacoes();
     
-    protected void atividadesAvancadas() {
-    	for(int i = 1; i < 5; i++)
-    		System.out.println("Atividade avançada " + i );
+    protected void atividadesAvancadas(int quantidade) {
+		for(int i = 1; i <= quantidade; i++)
+			System.out.println("Atividade avancada " + i );
+    	
     } 
     
-    protected void avaliacoesAvancadas() {
-    	for(int i = 1; i < 5; i++)
-    		System.out.println("Avaliação avançada " + i);
+    protected void avaliacoesAvancadas(int quantidade) {
+    	for(int i = 1; i <= quantidade; i++)
+    		System.out.println("Avaliacao avancada " + i);	
     }
 
 	protected double valorCurso(Curso c){
@@ -50,6 +42,6 @@ public abstract class Curso extends CursoAdapterRecurso{
 	}
 
 	protected void valorTotal(Curso c){
-		System.out.println(valorCurso(c) + valorRecursos());
+		System.out.println("Valor total R$" +(valorCurso(c) + valorRecursos()));
 	}
 }
