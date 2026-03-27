@@ -8,9 +8,11 @@ Os componentes possíveis para os cursos são:
 
 a. atividades
 b. avaliacoes
-c. atividades avançadas //apenas para os cursos premium e intensivo
-d. avaliações avançadas //apenas para o premium
+c. atividades avançadas     //apenas para os cursos premium e intensivo
+d. avaliações avançadas     //apenas para o premium
+e. emissão de certificado digital   //apenas para os cursos premium e intensivo
 
 Uso dos padrões:
-Template Method -> está no package Cursos. implementado pelo método iniciarCurso(). O métododo verifica qual é o curso instanciado e direciona a aplicação para o respectivo algoritmo implementado para o curso específico.
-Decorator -> está no package Recursos. implementado pelo método ... contido na classe RecursoDecorator. Essa classe é estendida pela classe CursoAdapterRecurso, a fim de que os recursos possam ser integrados com os cursos desejados pelo usuário. O método permite decorar cada curso instanciado com os seguintes decoradores: Material Complementar, Material Individual, Forum Exclusivo e Aulas Ao vivo.
+* Template Method -> está no package Cursos. implementado pelo método iniciarCurso(). O métododo verifica qual é o curso instanciado e direciona a aplicação para o respectivo algoritmo implementado para o curso específico.
+
+* Decorator -> está no package Recursos. implementado pelo método adicionarRecurso() contido na classe RecursoDecorator. Essa classe é estendida pela classe CursoAdapterRecurso, a fim de que os recursos possam ser integrados com os cursos desejados pelo usuário. O método permite decorar cada curso instanciado com os seguintes decoradores: Material Complementar, Material Individual, Forum Exclusivo e Aulas Ao vivo.
