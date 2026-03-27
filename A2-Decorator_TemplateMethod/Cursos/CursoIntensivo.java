@@ -28,6 +28,11 @@ public class CursoIntensivo extends Curso{
 		super.avaliacoesAvancadas(0);
 	}
 
+	@Override
+	protected void certificado(){
+		System.out.println("Certificado digital disponível");
+	}
+
 	public String toString(){
 		return "Curso Intensivo";
 	}

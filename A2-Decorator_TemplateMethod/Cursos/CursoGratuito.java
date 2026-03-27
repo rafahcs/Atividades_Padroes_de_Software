@@ -30,6 +30,11 @@ public class CursoGratuito extends Curso{
 		super.atividadesAvancadas(0);
 	}
 	
+	@Override
+	protected void certificado(){
+		System.out.println("Sem certificado");
+	}
+
 	public String toString(){
 		return "Curso Gratuito";
 	}

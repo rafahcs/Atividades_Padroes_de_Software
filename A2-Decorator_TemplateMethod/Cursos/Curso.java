@@ -12,15 +12,15 @@ public abstract class Curso extends CursoAdapterRecurso {
 		atividadesAvancadas(0); 
 		avaliacoesAvancadas(0); 
 		valorTotal(c);
-		
+		certificado();
 		System.out.println("Fim do curso.\n\n\n");
 	}
-	
 	
 	protected abstract void atividades();
 	protected abstract void prazoCurso();
     protected abstract void avaliacoes();
-    
+    protected abstract void certificado();
+
     protected void atividadesAvancadas(int quantidade) {
 		for(int i = 1; i <= quantidade; i++)
 			System.out.println("Atividade avancada " + i );

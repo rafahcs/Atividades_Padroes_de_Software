@@ -28,6 +28,11 @@ public class CursoPremium extends Curso{
 		super.avaliacoesAvancadas(5);
 	}
 
+	@Override
+	protected void certificado(){
+		System.out.println("Certificado digital disponível");
+	}
+
 	public String toString(){
 		return "Curso Premium";
 	}
