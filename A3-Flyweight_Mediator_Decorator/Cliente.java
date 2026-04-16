@@ -1,7 +1,9 @@
 import Flyweight.*;
 import Decorator.*;
 import Mediator.*;
+import Personagens.Guerreiro;
 import Personagens.IPersonagem;
+import Personagens.Mago;
 import Personagens.PersonagemConcreto;
 
 public class Cliente {
@@ -9,11 +11,12 @@ public class Cliente {
         MediadorArena arena = new MediadorArena();
 
         
-        IPersonagem g1 = new PersonagemConcreto("Heroi1", FlyweightFactory.getTipo("Guerreiro"));
-        IPersonagem m1 = new PersonagemConcreto("Heroi2", FlyweightFactory.getTipo("Mago"));
+        IPersonagem m1 = new Mago("Heroi1");
+        IPersonagem g1 = new Guerreiro("Heroi2");
+        IPersonagem m2 = new Mago("Inimigo1");
+        IPersonagem g2 = new Guerreiro("Inimigo2");
+
         
-        IPersonagem g2 = new PersonagemConcreto("Inimigo1", FlyweightFactory.getTipo("Guerreiro"));
-        IPersonagem a1 = new PersonagemConcreto("Inimigo2", FlyweightFactory.getTipo("Arqueiro"));
 
         
 
@@ -22,19 +25,23 @@ public class Cliente {
         exibirStatus(m1);
 
         
+        System.out.println("\nEquipando personagens...");
         g1 = new EspadaFlamejante(g1);
         m1 = new ArmaduraEncantada(m1);
 
-        System.out.println("Status com Equipamentos:");
+        System.out.println("\nStatus com Equipamentos:");
         exibirStatus(g1);
         exibirStatus(m1);
 
         //turno do jogador
-        arena.realizarAtaque(g1, g2);
-        arena.realizarAtaque(m1, g2);
+        arena.processarAcao(new Ataque(), g1, g2);
+        arena.processarAcao(new Ataque(), m1, m2);
+
         //turno do inimigo
-        arena.realizarAtaque(g2, m1);
-        arena.realizarAtaque(g2, g1);
+        arena.processarAcao(new Ataque(), g2, g1);
+        arena.processarAcao(new Ataque(), m2, m1);
+
+
         
     }
 

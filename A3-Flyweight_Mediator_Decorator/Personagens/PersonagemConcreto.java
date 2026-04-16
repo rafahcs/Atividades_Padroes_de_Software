@@ -1,5 +1,4 @@
 package Personagens;
-import Flyweight.TipoPersonagem;
 
 public class PersonagemConcreto implements IPersonagem {
     private String nome;
