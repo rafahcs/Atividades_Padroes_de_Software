@@ -1,37 +1,45 @@
-import Flyweight.*;
+//import Flyweight.*;
 import Decorator.*;
 import Mediator.*;
+import Personagens.Amazona;
+import Personagens.Arqueiro;
 import Personagens.Guerreiro;
 import Personagens.IPersonagem;
 import Personagens.Mago;
-import Personagens.PersonagemConcreto;
+//import Personagens.PersonagemConcreto;
 
 public class Cliente {
     public static void main(String[] args) {
         MediadorArena arena = new MediadorArena();
 
-        
+        //Cria personagens
         IPersonagem m1 = new Mago("Heroi1");
         IPersonagem g1 = new Guerreiro("Heroi2");
-        IPersonagem m2 = new Mago("Inimigo1");
-        IPersonagem g2 = new Guerreiro("Inimigo2");
+        IPersonagem m2 = new Arqueiro("Inimigo1");
+        IPersonagem g2 = new Amazona("Inimigo2");
 
         
-
-        
-
         System.out.println("Status Inicial:");
         exibirStatus(g1);
         exibirStatus(m1);
+        exibirStatus(m2);
+        exibirStatus(g2);
 
-        
+        //Prepara personagens
         System.out.println("\nEquipando personagens...");
         g1 = new EspadaFlamejante(g1);
-        m1 = new ArmaduraEncantada(m1);
+        m1 = new PocaoFuria(m1);
+        m2 = new ArmaduraEncantada(m2);
+        g2 = new EscudoIndestrutivel(g2);
 
         System.out.println("\nStatus com Equipamentos:");
+        //jogador
         exibirStatus(g1);
         exibirStatus(m1);
+
+        //inimigo
+        exibirStatus(g2);
+        exibirStatus(m2);
 
         //turno do jogador
         arena.processarAcao(new Ataque(), g1, g2);
@@ -46,6 +54,6 @@ public class Cliente {
     }
 
     public static void exibirStatus(IPersonagem p) {
-        System.out.println(p.getNome() + " [Atk: " + p.getAtaque() + " | Def: " + p.getDefesa() + "]");
+        System.out.println(p.getNome() + " [Life: " + p.getVida() + " | Atk: " + p.getAtaque() + " | Def: " + p.getDefesa() + " | Vel: " + p.getVelocidade() + "]");
     }
 }

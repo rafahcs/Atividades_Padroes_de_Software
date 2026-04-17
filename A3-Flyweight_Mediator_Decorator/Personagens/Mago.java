@@ -4,17 +4,41 @@ import Flyweight.FlyweightFactory;
 
 public class Mago implements IPersonagem {
     private String nome;
-    private int vida = 80;
+    private int vida = 100;
     private TipoPersonagem modelo;
 
     public Mago(String nome) {
         this.nome = nome;
-        this.modelo = FlyweightFactory.getTipo("Mago", "mago_3d.png", 80, 20);
+        this.modelo = FlyweightFactory.getTipo("Mago", "mago_3d.png", 80, 20, 30);
     }
 
-    @Override public int getAtaque() { return modelo.getAtaqueBase(); }
-    @Override public int getDefesa() { return modelo.getDefesaBase(); }
-    @Override public String getNome() { return nome + " (" + modelo.getTipo() + ")"; }
-    @Override public int getVida() { return vida; }
-    @Override public void receberDano(int dano) { this.vida -= dano; }
+    @Override 
+    public int getAtaque() { 
+        return modelo.getAtaqueBase(); 
+    }
+
+    @Override 
+    public int getDefesa() { 
+        return modelo.getDefesaBase(); 
+    }
+
+    @Override 
+    public String getNome() { 
+        return nome + " (" + modelo.getTipo() + ")"; 
+    }
+
+    @Override 
+    public int getVida() { 
+        return vida; 
+    }
+
+    @Override 
+    public void receberDano(int dano) { 
+        this.vida -= dano; 
+    }
+    
+    @Override
+    public int getVelocidade(){
+        return modelo.getVelocidade();
+    }
 }

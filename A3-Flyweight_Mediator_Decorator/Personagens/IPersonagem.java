@@ -5,4 +5,5 @@ public interface IPersonagem {
     String getNome();
     void receberDano(int dano);
     int getVida();
+    int getVelocidade();
 }

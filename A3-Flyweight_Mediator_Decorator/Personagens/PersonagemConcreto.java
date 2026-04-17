@@ -10,9 +10,32 @@ public class PersonagemConcreto implements IPersonagem {
         this.flyweight = flyweight;
     }
 
-    @Override public int getAtaque() { return flyweight.getAtaqueBase(); }
-    @Override public int getDefesa() { return flyweight.getDefesaBase(); }
-    @Override public String getNome() { return nome + " (" + flyweight.getTipo() + ")"; }
-    @Override public int getVida() { return vida; }
-    @Override public void receberDano(int dano) { this.vida -= dano; }
+    @Override 
+    public int getAtaque() { 
+        return flyweight.getAtaqueBase(); 
+    }
+
+    @Override 
+    public int getDefesa() { 
+        return flyweight.getDefesaBase(); 
+    }
+
+    @Override 
+    public String getNome() { 
+        return nome + " (" + flyweight.getTipo() + ")"; 
+    }
+
+    @Override 
+    public int getVida() { 
+        return vida; 
+    }
+
+    @Override 
+    public void receberDano(int dano) { 
+        this.vida -= dano; 
+    }
+
+    public int getVelocidade(){
+        return flyweight.getVelocidade();
+    }
 }
