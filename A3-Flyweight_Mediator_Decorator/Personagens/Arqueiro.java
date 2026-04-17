@@ -1,5 +1,4 @@
 package Personagens;
-
 import Flyweight.FlyweightFactory;
 
 public class Arqueiro implements IPersonagem{
